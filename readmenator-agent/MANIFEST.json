@@ -1,10 +1,10 @@
 {
   "tool": "readmenator",
   "schema_version": 2,
-  "generated_at": "2026-12-13T05:32:32Z",
+  "generated_at": "2026-12-13T05:35:30Z",
   "project_root": ".",
   "project_name": "canything",
-  "git_commit": "927fb21585e6ebaf49ed7a20c2c56c1bc87c6e3b",
+  "git_commit": "32fe1b98a4e5592d249afa6c5858b52a59c21fe1",
   "git_branch": "main",
   "source_fingerprint": "44892c4ed7944565dc316adb7ca601be3042ed3835d422fbe7e0e7a7cbcf3230",
   "freshness_check": "readmenator . fresh  # exit 0 = docs match sources, exit 1 = run: readmenator . --rebuild",
@@ -90,6 +90,11 @@
       "path": "KB_textutil-py-c.md",
       "lines": 158,
       "approx_tokens": 2848
+    },
+    {
+      "path": "MEMORY.md",
+      "lines": 97,
+      "approx_tokens": 1736
     },
     {
       "path": "SECURITY.md",

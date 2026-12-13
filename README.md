@@ -158,7 +158,7 @@ a zero-token polyglot static analysis tool. Regenerate with
   `yara_rules.yar` (YARA-lite) + `exclusions.yaml` (false-positive blocklist)
 - **[readmenator.mp4](./readmenator.mp4)** -- Cinematic synthwave overview video
 - **[.cursorrules](./.cursorrules)** -- Generated AI assistant rules
-- **`readmenator_audit.sarif`** -- SARIF v2.1.0 audit (written when the security scan is on)
+- **[readmenator_audit.sarif](./readmenator_audit.sarif)** -- SARIF v2.1.0 audit (when security scan is on)
 
 Cache (`.readmenator_cache/`), packaged agent skills (`.claude/skills/`), and the
 GitHub wiki mirror are also produced on `run`/`--rebuild`.
@@ -167,3 +167,10 @@ AI agents: Read `readmenator-wiki/index.md` first for the big picture, then `rea
 Developers: Read `KNOWLEDGE_BASE.md` for full architecture reference, open `readmenator-maps/index.html` for the visual gallery.
 <!-- /readmenator-kb-link -->
 
+<!-- deploynator-footer -->
+
+---
+
+Deployed with [deploynator](https://github.com/grisuno/deploynator)
+
+<!-- /deploynator-footer -->

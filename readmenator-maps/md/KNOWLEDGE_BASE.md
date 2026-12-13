@@ -12,7 +12,7 @@
 **Total Files Parsed:** 25 | **Total Symbols Extracted:** 438 | **Total Imports:** 134
  | **Resolved Imports:** 26
 
-<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:927fb21 | date:2026-07-18 -->
+<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:32fe1b9 | date:2026-07-18 -->
 
 
 ## Table of Contents
@@ -482,24 +482,24 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
 
 - `harness.py` imports `subprocess` (0 hop to `harness.py`) [high]
   Path: harness.py
+- `harness.py` imports `subprocess` (1 hop to `record.py`) [high]
+  Path: harness.py -> record.py
 - `harness.py` imports `subprocess` (1 hop to `bridge.py`) [high]
   Path: harness.py -> bridge.py
 - `harness.py` imports `subprocess` (1 hop to `casvals.py`) [high]
   Path: harness.py -> casvals.py
-- `harness.py` imports `subprocess` (1 hop to `record.py`) [high]
-  Path: harness.py -> record.py
-- `harness.py` imports `subprocess` (2 hops to `manifest.py`) [high]
-  Path: harness.py -> bridge.py -> manifest.py
 - `harness.py` imports `subprocess` (2 hops to `cworker.py`) [high]
   Path: harness.py -> record.py -> cworker.py
+- `harness.py` imports `subprocess` (2 hops to `manifest.py`) [high]
+  Path: harness.py -> bridge.py -> manifest.py
 - `record.py` imports `subprocess` (0 hop to `record.py`) [high]
   Path: record.py
 - `record.py` imports `subprocess` (1 hop to `bridge.py`) [high]
   Path: record.py -> bridge.py
-- `record.py` imports `subprocess` (1 hop to `casvals.py`) [high]
-  Path: record.py -> casvals.py
 - `record.py` imports `subprocess` (1 hop to `cworker.py`) [high]
   Path: record.py -> cworker.py
+- `record.py` imports `subprocess` (1 hop to `casvals.py`) [high]
+  Path: record.py -> casvals.py
 - `record.py` imports `subprocess` (2 hops to `manifest.py`) [high]
   Path: record.py -> bridge.py -> manifest.py
 - `record.py` imports `subprocess` (2 hops to `record.py`) [high]

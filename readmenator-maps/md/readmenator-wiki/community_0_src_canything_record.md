@@ -70,15 +70,15 @@ This community groups 6 file(s) rooted at `src/canything` with dominant language
 ## Risks
 
 - [taint high] `src/canything/harness.py` -> `src/canything/harness.py` via `subprocess` (0 hops)
+- [taint high] `src/canything/harness.py` -> `src/canything/record.py` via `subprocess` (1 hops)
 - [taint high] `src/canything/harness.py` -> `src/canything/bridge.py` via `subprocess` (1 hops)
 - [taint high] `src/canything/harness.py` -> `src/canything/casvals.py` via `subprocess` (1 hops)
-- [taint high] `src/canything/harness.py` -> `src/canything/record.py` via `subprocess` (1 hops)
-- [taint high] `src/canything/harness.py` -> `src/canything/manifest.py` via `subprocess` (2 hops)
 - [taint high] `src/canything/harness.py` -> `src/canything/cworker.py` via `subprocess` (2 hops)
+- [taint high] `src/canything/harness.py` -> `src/canything/manifest.py` via `subprocess` (2 hops)
 - [taint high] `src/canything/record.py` -> `src/canything/record.py` via `subprocess` (0 hops)
 - [taint high] `src/canything/record.py` -> `src/canything/bridge.py` via `subprocess` (1 hops)
-- [taint high] `src/canything/record.py` -> `src/canything/casvals.py` via `subprocess` (1 hops)
 - [taint high] `src/canything/record.py` -> `src/canything/cworker.py` via `subprocess` (1 hops)
+- [taint high] `src/canything/record.py` -> `src/canything/casvals.py` via `subprocess` (1 hops)
 - [taint high] `src/canything/record.py` -> `src/canything/manifest.py` via `subprocess` (2 hops)
 - [taint high] `src/canything/record.py` -> `src/canything/record.py` via `subprocess` (2 hops)
 - [cycle] `src/canything/cworker.py` -> `src/canything/record.py` -> `src/canything/cworker.py`

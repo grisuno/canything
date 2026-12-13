@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "canything"
-version = "0.1.0"
+version = "0.2.0"
 description = "Port anything to C, one verified piece at a time: record the original's behavior, replay it against the C port, refuse to pass when they differ."
 readme = "README.md"
 requires-python = ">=3.10"
