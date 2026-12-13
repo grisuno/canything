@@ -293,3 +293,63 @@ def test_recorded_cases_replay(demo):
     assert rows
     answered = harness.replay(crate)
     assert len(answered) == len(rows)
+
+
+# ---------------------------------------------------------------------------
+# formal (Lean 4), skipped when testme or Lean is not available
+# ---------------------------------------------------------------------------
+
+def test_formal_proves_the_clamp_port(tmp_path):
+    pytest.importorskip("testme")
+    from canything import formal as formal_mod
+
+    try:
+        lean_dir = formal_mod.find_lean_dir()
+        formal_mod.find_lake()
+    except formal_mod.FormalError:
+        pytest.skip("testme's Lean runtime or lake is not available")
+
+    _write(tmp_path / "orig.py",
+           "def clamp(value: int, low: int, high: int) -> int:\n"
+           "    if value < low:\n        return low\n"
+           "    if value > high:\n        return high\n"
+           "    return value\n")
+    analysis = manifest.analyze(tmp_path, "python")
+    crate = bridge.make_crate(tmp_path, analysis.units[0])
+    loaded = bridge.Manifest.load(crate)
+    record.record(loaded, crate, count=10)
+    (crate / "port.c").write_text(
+        "long long clamp(CasCtx *ctx, long long value, long long low, long long high) {\n"
+        "    (void)ctx;\n"
+        "    if (value < low) return low;\n"
+        "    if (value > high) return high;\n"
+        "    return value;\n"
+        "}\n")
+    assert formal_mod.formal(loaded, crate, lean_dir=str(lean_dir)) is True
+
+
+def test_formal_refuses_a_wrong_port(tmp_path):
+    pytest.importorskip("testme")
+    from canything import formal as formal_mod
+
+    try:
+        lean_dir = formal_mod.find_lean_dir()
+        formal_mod.find_lake()
+    except formal_mod.FormalError:
+        pytest.skip("testme's Lean runtime or lake is not available")
+
+    _write(tmp_path / "orig.py",
+           "def clamp(value: int, low: int, high: int) -> int:\n"
+           "    if value < low:\n        return low\n"
+           "    if value > high:\n        return high\n"
+           "    return value\n")
+    analysis = manifest.analyze(tmp_path, "python")
+    crate = bridge.make_crate(tmp_path, analysis.units[0])
+    loaded = bridge.Manifest.load(crate)
+    record.record(loaded, crate, count=10)
+    (crate / "port.c").write_text(
+        "long long clamp(CasCtx *ctx, long long value, long long low, long long high) {\n"
+        "    (void)ctx;\n"
+        "    return value;\n"
+        "}\n")
+    assert formal_mod.formal(loaded, crate, lean_dir=str(lean_dir)) is False

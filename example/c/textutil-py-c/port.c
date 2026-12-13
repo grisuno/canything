@@ -5,7 +5,7 @@
 
 int has_at(CasCtx *ctx, const char *text) {
     (void)ctx;
-    return text && strchr(text, '@') != NULL;
+    return strchr(text, '@') != NULL;
 }
 
 long long clamp(CasCtx *ctx, long long value, long long low, long long high) {

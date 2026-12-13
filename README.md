@@ -64,6 +64,7 @@ canything gate   example/c/textutil-py-c     # the full check
 | `fuzz <crate>` | Fresh inputs from a new seed through the original and the port; `--keep` appends the mismatching ones to the recording. |
 | `bench <crate>` | Times the recorded cases on the original and on the port (through the harness, so the crossing is included). |
 | `cases <crate>` | What the recording holds: per function, cases, how many threw, the errors thrown most; `--stats` for the kinds of arguments and results. |
+| `formal <crate>` | Proves the C port equals the original in Lean 4 (through `testme`): a universal theorem per shared function, plus a kernel-checked `decide` per recorded call. `--lean-dir` points at testme's Lean runtime. |
 | `selftest` | Checks the checking: plants wrong ports and requires `diff`/`gate` to refuse each, and a correct port to pass. |
 
 ## What is supported
@@ -83,6 +84,42 @@ The recording is the spec. The answer must match it: objects key by key in order
 distinct from `0`, and errors by class (`--messages` also compares the text; C and Go originals
 always compare text, since their errors have no class). Values JSON cannot hold travel as
 markers (`{"$num":"NaN"}`, `{"$undefined":true}`, ...), so nothing is lost on the way.
+
+## Formal proofs (Lean 4)
+
+`diff` and `gate` are evidence over the inputs that were run. `formal` goes further
+where it can: it lowers the original (Python, through
+[testme](https://github.com/grisuno/testme)'s TIR) and the port (C, through testme's C front
+end) to the same Lean value model and asks the Lean kernel to check
+
+```lean
+theorem equiv_clamp : ∀ a b c, py_clamp a b c = c_clamp a b c
+```
+
+A universal proof is attempted first (`rfl`, `simp`, case splits). Independently, every
+recorded call is checked one by one with `decide`, which the kernel evaluates:
+
+```lean
+example : (py_clamp (Value.int 1) (Value.int 2) (Value.int 3)).same
+          (c_clamp (Value.int 1) (Value.int 2) (Value.int 3)) = true := by decide
+```
+
+Example run on `example/c/textutil-py-c`:
+
+```
+initials: cannot lower to Lean yet
+  python: TM1002: method call 'append' is not in the pure allowlist
+  c: TM1100: array indexing is not supported
+clamp                    PROVED       by simp
+has_at                   PROVED       by simp
+cases                    285 checked by the kernel (`decide`), 0 skipped
+```
+
+The trust sits in the two front ends, not in a solver: both lower to the same core
+semantics, and the kernel checks the result. Nothing is assumed: a construct the model
+does not cover is reported, a failed proof is reported as not proved, and `sorry` is never
+emitted. `formal` needs testme and a Lean 4 toolchain (`elan`); `TESTME_LEAN_DIR` or
+`--lean-dir` points at testme's Lean runtime when it is not installed.
 
 ## What a pass means
 

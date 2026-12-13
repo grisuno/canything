@@ -9,6 +9,7 @@
     canything fuzz <crate>              fresh inputs, original against port
     canything bench <crate>             time the port on the recorded cases
     canything cases <crate>             what the recording holds
+    canything formal <crate>            prove the C port equals the original in Lean 4
     canything selftest                  check the checking
 """
 
@@ -121,6 +122,13 @@ def _parser() -> argparse.ArgumentParser:
     p.add_argument("--stats", action="store_true")
     p.add_argument("--json", action="store_true")
     p.set_defaults(run=_cases)
+
+    p = sub.add_parser("formal", help="prove the C port equals the original in Lean 4")
+    p.add_argument("crate", nargs="?", default=".")
+    p.add_argument("--lean-dir", default=None,
+                   help="testme's Lean runtime (default: TESTME_LEAN_DIR or found)")
+    p.add_argument("--timeout", type=int, default=900)
+    p.set_defaults(run=_formal)
 
     p = sub.add_parser("selftest", help="check the checking with planted wrong ports")
     p.add_argument("--verbose", action="store_true")
@@ -294,6 +302,20 @@ def _fuzz(args) -> int:
                 out.write(dumps(expected) + "\n")
         print(f"kept {len(mismatches)} case(s) in {record.CASES}")
     return 0 if not mismatches else 1
+
+
+def _formal(args) -> int:
+    from . import formal as formal_mod
+
+    crate = _crate_dir(args.crate)
+    loaded = bridge.Manifest.load(crate)
+    try:
+        proved = formal_mod.formal(loaded, crate, lean_dir=args.lean_dir,
+                                   timeout=args.timeout)
+    except formal_mod.FormalError as exc:
+        print(str(exc), file=sys.stderr)
+        return 2
+    return 0 if proved else 1
 
 
 def _bench(args) -> int:
