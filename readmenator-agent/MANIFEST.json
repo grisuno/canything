@@ -1,32 +1,38 @@
 {
   "tool": "readmenator",
   "schema_version": 2,
-  "generated_at": "2026-10-08T00:47:06Z",
+  "generated_at": "2026-12-13T05:32:32Z",
   "project_root": ".",
-  "project_name": "readmenator_template_3z4dc_ag",
-  "git_commit": "81ac18d701af656b9f42350faec84383009f85b0",
+  "project_name": "canything",
+  "git_commit": "927fb21585e6ebaf49ed7a20c2c56c1bc87c6e3b",
   "git_branch": "main",
-  "source_fingerprint": "c71711af18c7d14a4666f84f24afd3f6f909befe866da92a935b43719d9e718e",
+  "source_fingerprint": "44892c4ed7944565dc316adb7ca601be3042ed3835d422fbe7e0e7a7cbcf3230",
   "freshness_check": "readmenator . fresh  # exit 0 = docs match sources, exit 1 = run: readmenator . --rebuild",
-  "files": 2,
-  "symbols": 0,
-  "imports": 0,
-  "calls": 0,
-  "inherits": 0,
-  "resolved_imports": 0,
+  "files": 25,
+  "symbols": 438,
+  "imports": 134,
+  "calls": 1677,
+  "inherits": 1,
+  "resolved_imports": 26,
   "security_findings": 0,
   "languages": {
-    "py": 1,
+    "c": 4,
+    "h": 3,
+    "py": 17,
     "sh": 1
   },
   "subsystems": {
-    "root": 2
+    "canything": 15,
+    "misc": 3,
+    "runtime": 2,
+    "textutil-py-c": 5
   },
   "entrypoints": [
-    "app.py"
+    "src/canything/cli.py"
   ],
   "start_here": "INDEX.md",
   "read_order": [
+    "readmenator-agent/MEMORY.md  # rules, workflow, done criteria, session log",
     "readmenator-wiki/index.md  # big picture, communities, god nodes",
     "readmenator-agent/INDEX.md  # file -> purpose -> used-by count",
     "readmenator-agent/GOTCHAS.md  # blast radius before editing",
@@ -35,39 +41,55 @@
   "workflow": [
     "ls *.md readmenator-*/  # orient: docs first, ignore build noise",
     "grep -n '<keyword>' INDEX*.md SYMBOLS*.md",
+    "readmenator . ask '<question>'  # GraphRAG context (--global for overviews)",
     "cat KB_<subsystem>.md",
     "grep -n '<file>' ARCHITECTURE*.md API*.md"
   ],
   "documents": [
     {
       "path": "API.md",
-      "lines": 3,
-      "approx_tokens": 9
+      "lines": 362,
+      "approx_tokens": 9473
     },
     {
       "path": "ARCHITECTURE.md",
-      "lines": 9,
-      "approx_tokens": 32
+      "lines": 48,
+      "approx_tokens": 714
     },
     {
       "path": "CONCEPTS.md",
-      "lines": 3,
-      "approx_tokens": 8
+      "lines": 120,
+      "approx_tokens": 4375
     },
     {
       "path": "GOTCHAS.md",
-      "lines": 13,
-      "approx_tokens": 86
+      "lines": 48,
+      "approx_tokens": 586
     },
     {
       "path": "INDEX.md",
-      "lines": 6,
-      "approx_tokens": 68
+      "lines": 29,
+      "approx_tokens": 748
     },
     {
-      "path": "KB_root.md",
-      "lines": 10,
-      "approx_tokens": 52
+      "path": "KB_canything.md",
+      "lines": 282,
+      "approx_tokens": 3589
+    },
+    {
+      "path": "KB_misc.md",
+      "lines": 50,
+      "approx_tokens": 773
+    },
+    {
+      "path": "KB_runtime.md",
+      "lines": 125,
+      "approx_tokens": 2469
+    },
+    {
+      "path": "KB_textutil-py-c.md",
+      "lines": 158,
+      "approx_tokens": 2848
     },
     {
       "path": "SECURITY.md",
@@ -76,8 +98,8 @@
     },
     {
       "path": "SYMBOLS.md",
-      "lines": 4,
-      "approx_tokens": 23
+      "lines": 442,
+      "approx_tokens": 11375
     },
     {
       "path": "recipes/add-function.md",
@@ -86,13 +108,13 @@
     },
     {
       "path": "recipes/change-impact.md",
-      "lines": 7,
-      "approx_tokens": 94
+      "lines": 9,
+      "approx_tokens": 109
     },
     {
       "path": "recipes/fix-cycle.md",
-      "lines": 6,
-      "approx_tokens": 65
+      "lines": 7,
+      "approx_tokens": 113
     },
     {
       "path": "recipes/fix-security.md",
@@ -102,7 +124,7 @@
     {
       "path": "recipes/reduce-complexity.md",
       "lines": 9,
-      "approx_tokens": 70
+      "approx_tokens": 79
     }
   ],
   "regenerate": "readmenator . --rebuild"

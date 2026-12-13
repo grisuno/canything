@@ -4,15 +4,23 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 ## Suggested
 
-### Q: What does app.py depend on, and what depends on it? (0 connections)
+### Q: What does casvals.py depend on, and what depends on it? (7 connections)
 
 - Status: unanswered
 
-### Q: What does install.sh depend on, and what depends on it? (0 connections)
+### Q: What does record.py depend on, and what depends on it? (5 connections)
 
 - Status: unanswered
 
-### Q: What is the overall architecture of this codebase?
+### Q: What does bridge.py depend on, and what depends on it? (5 connections)
+
+- Status: unanswered
+
+### Q: How are the 6 files in 'src/canything: record' related to each other?
+
+- Status: unanswered
+
+### Q: Why are cli.py and manifest.py connected through 4 hops across 2 communities?
 
 - Status: unanswered
 

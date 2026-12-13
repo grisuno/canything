@@ -1,0 +1,345 @@
+{
+ "schema_version": 1,
+ "format": "jsonl",
+ "meta": {
+  "modules": 24,
+  "entities": 387,
+  "languages": {
+   "c": 4,
+   "h": 3,
+   "py": 16,
+   "sh": 1
+  },
+  "kinds": {
+   "attribute": 44,
+   "class": 14,
+   "classmethod": 2,
+   "constant": 56,
+   "constructor": 5,
+   "function": 203,
+   "macro": 6,
+   "method": 16,
+   "module": 24,
+   "property": 1,
+   "struct": 10,
+   "type_alias": 4,
+   "variable": 2
+  },
+  "truncated": false,
+  "skipped_files": 1,
+  "privacy_mode": false
+ },
+ "coverage": {
+  "overall": {
+   "documented": 107,
+   "total": 285,
+   "percent": 37.5
+  },
+  "by_kind": {
+   "class": {
+    "documented": 4,
+    "total": 14,
+    "percent": 28.6
+   },
+   "classmethod": {
+    "documented": 0,
+    "total": 2,
+    "percent": 0.0
+   },
+   "constructor": {
+    "documented": 0,
+    "total": 5,
+    "percent": 0.0
+   },
+   "function": {
+    "documented": 78,
+    "total": 203,
+    "percent": 38.4
+   },
+   "macro": {
+    "documented": 2,
+    "total": 6,
+    "percent": 33.3
+   },
+   "method": {
+    "documented": 2,
+    "total": 16,
+    "percent": 12.5
+   },
+   "module": {
+    "documented": 19,
+    "total": 24,
+    "percent": 79.2
+   },
+   "property": {
+    "documented": 0,
+    "total": 1,
+    "percent": 0.0
+   },
+   "struct": {
+    "documented": 0,
+    "total": 10,
+    "percent": 0.0
+   },
+   "type_alias": {
+    "documented": 2,
+    "total": 4,
+    "percent": 50.0
+   }
+  },
+  "by_module": {
+   "example/c/textutil-py-c/cas.c": {
+    "documented": 14,
+    "total": 43,
+    "percent": 32.6
+   },
+   "example/c/textutil-py-c/cas.h": {
+    "documented": 14,
+    "total": 39,
+    "percent": 35.9
+   },
+   "example/c/textutil-py-c/harness.c": {
+    "documented": 1,
+    "total": 2,
+    "percent": 50.0
+   },
+   "example/c/textutil-py-c/port.c": {
+    "documented": 4,
+    "total": 4,
+    "percent": 100.0
+   },
+   "example/c/textutil-py-c/port.h": {
+    "documented": 4,
+    "total": 4,
+    "percent": 100.0
+   },
+   "example/textutil.py": {
+    "documented": 4,
+    "total": 4,
+    "percent": 100.0
+   },
+   "install.sh": {
+    "documented": 0,
+    "total": 1,
+    "percent": 0.0
+   },
+   "src/canything/__init__.py": {
+    "documented": 1,
+    "total": 1,
+    "percent": 100.0
+   },
+   "src/canything/bridge.py": {
+    "documented": 1,
+    "total": 12,
+    "percent": 8.3
+   },
+   "src/canything/casvals.py": {
+    "documented": 4,
+    "total": 8,
+    "percent": 50.0
+   },
+   "src/canything/cli.py": {
+    "documented": 1,
+    "total": 2,
+    "percent": 50.0
+   },
+   "src/canything/codec.py": {
+    "documented": 3,
+    "total": 4,
+    "percent": 75.0
+   },
+   "src/canything/compare.py": {
+    "documented": 4,
+    "total": 13,
+    "percent": 30.8
+   },
+   "src/canything/cworker.py": {
+    "documented": 2,
+    "total": 3,
+    "percent": 66.7
+   },
+   "src/canything/gate.py": {
+    "documented": 1,
+    "total": 6,
+    "percent": 16.7
+   },
+   "src/canything/generate.py": {
+    "documented": 7,
+    "total": 14,
+    "percent": 50.0
+   },
+   "src/canything/harness.py": {
+    "documented": 3,
+    "total": 11,
+    "percent": 27.3
+   },
+   "src/canything/manifest.py": {
+    "documented": 3,
+    "total": 14,
+    "percent": 21.4
+   },
+   "src/canything/record.py": {
+    "documented": 3,
+    "total": 9,
+    "percent": 33.3
+   },
+   "src/canything/runtime/cas.c": {
+    "documented": 14,
+    "total": 43,
+    "percent": 32.6
+   },
+   "src/canything/runtime/cas.h": {
+    "documented": 14,
+    "total": 39,
+    "percent": 35.9
+   },
+   "src/canything/selftest.py": {
+    "documented": 1,
+    "total": 2,
+    "percent": 50.0
+   },
+   "src/canything/values.py": {
+    "documented": 3,
+    "total": 5,
+    "percent": 60.0
+   },
+   "src/canything/worker.py": {
+    "documented": 1,
+    "total": 2,
+    "percent": 50.0
+   }
+  }
+ },
+ "modules": [
+  {
+   "uid": "example/c/textutil-py-c/cas.c",
+   "path": "modules/example.c.textutil-py-c.cas.c.jsonl",
+   "entities": 43
+  },
+  {
+   "uid": "example/c/textutil-py-c/cas.h",
+   "path": "modules/example.c.textutil-py-c.cas.h.jsonl",
+   "entities": 40
+  },
+  {
+   "uid": "example/c/textutil-py-c/harness.c",
+   "path": "modules/example.c.textutil-py-c.harness.c.jsonl",
+   "entities": 2
+  },
+  {
+   "uid": "example/c/textutil-py-c/port.c",
+   "path": "modules/example.c.textutil-py-c.port.c.jsonl",
+   "entities": 4
+  },
+  {
+   "uid": "example/c/textutil-py-c/port.h",
+   "path": "modules/example.c.textutil-py-c.port.h.jsonl",
+   "entities": 4
+  },
+  {
+   "uid": "example/textutil.py",
+   "path": "modules/example.textutil.py.jsonl",
+   "entities": 4
+  },
+  {
+   "uid": "install.sh",
+   "path": "modules/install.sh.jsonl",
+   "entities": 1
+  },
+  {
+   "uid": "src/canything/__init__.py",
+   "path": "modules/src.canything.__init__.py.jsonl",
+   "entities": 1
+  },
+  {
+   "uid": "src/canything/bridge.py",
+   "path": "modules/src.canything.bridge.py.jsonl",
+   "entities": 24
+  },
+  {
+   "uid": "src/canything/casvals.py",
+   "path": "modules/src.canything.casvals.py.jsonl",
+   "entities": 9
+  },
+  {
+   "uid": "src/canything/cli.py",
+   "path": "modules/src.canything.cli.py.jsonl",
+   "entities": 2
+  },
+  {
+   "uid": "src/canything/codec.py",
+   "path": "modules/src.canything.codec.py.jsonl",
+   "entities": 4
+  },
+  {
+   "uid": "src/canything/compare.py",
+   "path": "modules/src.canything.compare.py.jsonl",
+   "entities": 28
+  },
+  {
+   "uid": "src/canything/cworker.py",
+   "path": "modules/src.canything.cworker.py.jsonl",
+   "entities": 4
+  },
+  {
+   "uid": "src/canything/gate.py",
+   "path": "modules/src.canything.gate.py.jsonl",
+   "entities": 8
+  },
+  {
+   "uid": "src/canything/generate.py",
+   "path": "modules/src.canything.generate.py.jsonl",
+   "entities": 26
+  },
+  {
+   "uid": "src/canything/harness.py",
+   "path": "modules/src.canything.harness.py.jsonl",
+   "entities": 12
+  },
+  {
+   "uid": "src/canything/manifest.py",
+   "path": "modules/src.canything.manifest.py.jsonl",
+   "entities": 44
+  },
+  {
+   "uid": "src/canything/record.py",
+   "path": "modules/src.canything.record.py.jsonl",
+   "entities": 11
+  },
+  {
+   "uid": "src/canything/runtime/cas.c",
+   "path": "modules/src.canything.runtime.cas.c.jsonl",
+   "entities": 43
+  },
+  {
+   "uid": "src/canything/runtime/cas.h",
+   "path": "modules/src.canything.runtime.cas.h.jsonl",
+   "entities": 40
+  },
+  {
+   "uid": "src/canything/selftest.py",
+   "path": "modules/src.canything.selftest.py.jsonl",
+   "entities": 5
+  },
+  {
+   "uid": "src/canything/values.py",
+   "path": "modules/src.canything.values.py.jsonl",
+   "entities": 26
+  },
+  {
+   "uid": "src/canything/worker.py",
+   "path": "modules/src.canything.worker.py.jsonl",
+   "entities": 2
+  }
+ ],
+ "warnings": {
+  "path": "warnings.jsonl",
+  "total": 175
+ },
+ "usage": [
+  "grep -h '\"name\":\"<Name>\"' readmenator-apidocs/api/modules/*.jsonl",
+  "grep -h '\"qualname\":\"<Owner.method>\"' readmenator-apidocs/api/modules/*.jsonl",
+  "cat readmenator-apidocs/api/modules/<module-slug>.jsonl",
+  "grep -h '\"code\":\"DOC001\"' readmenator-apidocs/api/warnings.jsonl"
+ ]
+}

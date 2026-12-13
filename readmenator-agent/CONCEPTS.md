@@ -1,3 +1,120 @@
 # Concepts
 
-No concepts extracted.
+Nouns map atomically to file sets (EXTRACTED); verbs aggregate structural edges (INFERRED).
+
+- `canything` | files=20 | mentions=37 | `example/c/textutil-py-c/harness.c`, `example/c/textutil-py-c/port.h`, `src/canything/__init__.py`, `src/canything/bridge.py`, `src/canything/casvals.py`, `src/canything/cli.py`, `src/canything/codec.py`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/gate.py`
+- `one` | files=15 | mentions=43 | `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `src/canything/__init__.py`, `src/canything/casvals.py`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/gate.py`, `src/canything/generate.py`, `src/canything/harness.py`, `src/canything/record.py`
+- `value` | files=14 | mentions=116 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `example/c/textutil-py-c/port.h`, `example/textutil.py`, `src/canything/bridge.py`, `src/canything/casvals.py`, `src/canything/codec.py`, `src/canything/cworker.py`, `src/canything/generate.py`
+- `port` | files=14 | mentions=51 | `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `example/c/textutil-py-c/port.h`, `example/textutil.py`, `src/canything/__init__.py`, `src/canything/bridge.py`, `src/canything/cli.py`, `src/canything/compare.py`, `src/canything/gate.py`, `src/canything/harness.py`
+- `line` | files=13 | mentions=19 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/casvals.py`, `src/canything/cli.py`, `src/canything/codec.py`, `src/canything/compare.py`, `src/canything/harness.py`, `src/canything/manifest.py`, `src/canything/record.py`, `src/canything/runtime/cas.c`
+- `json` | files=12 | mentions=92 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/bridge.py`, `src/canything/casvals.py`, `src/canything/cli.py`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/harness.py`, `src/canything/manifest.py`, `src/canything/runtime/cas.c`
+- `call` | files=12 | mentions=45 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/bridge.py`, `src/canything/codec.py`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/generate.py`, `src/canything/harness.py`, `src/canything/record.py`, `src/canything/runtime/cas.c`
+- `recorded` | files=12 | mentions=23 | `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/harness.c`, `src/canything/bridge.py`, `src/canything/cli.py`, `src/canything/codec.py`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/gate.py`, `src/canything/generate.py`, `src/canything/harness.py`
+- `when` | files=11 | mentions=33 | `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.h`, `example/textutil.py`, `src/canything/bridge.py`, `src/canything/compare.py`, `src/canything/gate.py`, `src/canything/harness.py`, `src/canything/manifest.py`, `src/canything/record.py`, `src/canything/runtime/cas.h`
+- `its` | files=11 | mentions=21 | `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `src/canything/bridge.py`, `src/canything/casvals.py`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/generate.py`, `src/canything/harness.py`, `src/canything/record.py`, `src/canything/runtime/cas.h`
+- `original` | files=10 | mentions=23 | `example/textutil.py`, `src/canything/bridge.py`, `src/canything/cli.py`, `src/canything/codec.py`, `src/canything/cworker.py`, `src/canything/gate.py`, `src/canything/harness.py`, `src/canything/record.py`, `src/canything/selftest.py`, `src/canything/worker.py`
+- `answer` | files=10 | mentions=21 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/bridge.py`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/harness.py`, `src/canything/record.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`, `src/canything/worker.py`
+- `recording` | files=10 | mentions=15 | `src/canything/casvals.py`, `src/canything/cli.py`, `src/canything/codec.py`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/gate.py`, `src/canything/generate.py`, `src/canything/record.py`, `src/canything/values.py`, `src/canything/worker.py`
+- `argument` | files=10 | mentions=14 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/bridge.py`, `src/canything/codec.py`, `src/canything/cworker.py`, `src/canything/gate.py`, `src/canything/generate.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`, `tests/test_canything.py`
+- `text` | files=9 | mentions=57 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `example/c/textutil-py-c/port.h`, `example/textutil.py`, `src/canything/compare.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`, `tests/test_canything.py`
+- `int` | files=9 | mentions=44 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `example/c/textutil-py-c/port.h`, `src/canything/casvals.py`, `src/canything/manifest.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`, `src/canything/values.py`
+- `harness` | files=9 | mentions=22 | `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/harness.c`, `src/canything/bridge.py`, `src/canything/cli.py`, `src/canything/cworker.py`, `src/canything/harness.py`, `src/canything/runtime/cas.h`, `src/canything/values.py`, `tests/test_canything.py`
+- `number` | files=9 | mentions=14 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/casvals.py`, `src/canything/compare.py`, `src/canything/harness.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`, `src/canything/values.py`, `tests/test_canything.py`
+- `runs` | files=9 | mentions=13 | `example/c/textutil-py-c/cas.h`, `src/canything/codec.py`, `src/canything/cworker.py`, `src/canything/gate.py`, `src/canything/generate.py`, `src/canything/record.py`, `src/canything/runtime/cas.h`, `src/canything/selftest.py`, `src/canything/worker.py`
+- `each` | files=9 | mentions=11 | `example/c/textutil-py-c/port.h`, `example/textutil.py`, `src/canything/bridge.py`, `src/canything/gate.py`, `src/canything/generate.py`, `src/canything/manifest.py`, `src/canything/record.py`, `src/canything/selftest.py`, `src/canything/worker.py`
+- `len` | files=8 | mentions=47 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `src/canything/bridge.py`, `src/canything/cworker.py`, `src/canything/generate.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`
+- `values` | files=8 | mentions=15 | `example/c/textutil-py-c/cas.h`, `src/canything/codec.py`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/generate.py`, `src/canything/harness.py`, `src/canything/runtime/cas.h`, `src/canything/values.py`
+- `cas` | files=7 | mentions=356 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `example/c/textutil-py-c/port.h`, `src/canything/bridge.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`
+- `array` | files=7 | mentions=43 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/bridge.py`, `src/canything/cworker.py`, `src/canything/generate.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`
+- `write` | files=7 | mentions=23 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/casvals.py`, `src/canything/record.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`, `tests/test_canything.py`
+- `raw` | files=7 | mentions=21 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/casvals.py`, `src/canything/harness.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`, `tests/test_canything.py`
+- `string` | files=7 | mentions=11 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/generate.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`
+- `writes` | files=7 | mentions=9 | `example/c/textutil-py-c/cas.h`, `src/canything/bridge.py`, `src/canything/casvals.py`, `src/canything/runtime/cas.h`, `src/canything/selftest.py`, `src/canything/worker.py`, `tests/test_canything.py`
+- `holds` | files=7 | mentions=7 | `example/c/textutil-py-c/cas.h`, `src/canything/bridge.py`, `src/canything/cli.py`, `src/canything/codec.py`, `src/canything/cworker.py`, `src/canything/manifest.py`, `src/canything/runtime/cas.h`
+- `ctx` | files=6 | mentions=158 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `example/c/textutil-py-c/port.h`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`
+- `error` | files=6 | mentions=27 | `example/c/textutil-py-c/cas.h`, `src/canything/compare.py`, `src/canything/generate.py`, `src/canything/record.py`, `src/canything/runtime/cas.h`, `tests/test_canything.py`
+- `key` | files=6 | mentions=18 | `example/c/textutil-py-c/cas.h`, `src/canything/casvals.py`, `src/canything/compare.py`, `src/canything/runtime/cas.h`, `src/canything/values.py`, `tests/test_canything.py`
+- `cases` | files=6 | mentions=15 | `src/canything/cli.py`, `src/canything/compare.py`, `src/canything/generate.py`, `src/canything/harness.py`, `src/canything/record.py`, `tests/test_canything.py`
+- `crate` | files=6 | mentions=15 | `src/canything/bridge.py`, `src/canything/cli.py`, `src/canything/cworker.py`, `src/canything/harness.py`, `src/canything/selftest.py`, `tests/test_canything.py`
+- `calls` | files=6 | mentions=14 | `example/c/textutil-py-c/harness.c`, `src/canything/cworker.py`, `src/canything/gate.py`, `src/canything/generate.py`, `src/canything/harness.py`, `src/canything/record.py`
+- `bridge` | files=6 | mentions=13 | `example/c/textutil-py-c/harness.c`, `example/c/textutil-py-c/port.h`, `src/canything/bridge.py`, `src/canything/cli.py`, `src/canything/harness.py`, `tests/test_canything.py`
+- `function` | files=6 | mentions=13 | `example/c/textutil-py-c/cas.h`, `src/canything/bridge.py`, `src/canything/compare.py`, `src/canything/generate.py`, `src/canything/record.py`, `src/canything/runtime/cas.h`
+- `not` | files=6 | mentions=12 | `example/c/textutil-py-c/cas.h`, `src/canything/casvals.py`, `src/canything/cworker.py`, `src/canything/gate.py`, `src/canything/manifest.py`, `src/canything/runtime/cas.h`
+- `diff` | files=6 | mentions=11 | `src/canything/cli.py`, `src/canything/compare.py`, `src/canything/gate.py`, `src/canything/harness.py`, `src/canything/selftest.py`, `tests/test_canything.py`
+- `python` | files=6 | mentions=11 | `example/c/textutil-py-c/port.c`, `src/canything/casvals.py`, `src/canything/codec.py`, `src/canything/cworker.py`, `src/canything/manifest.py`, `tests/test_canything.py`
+- `process` | files=6 | mentions=10 | `example/c/textutil-py-c/cas.h`, `src/canything/codec.py`, `src/canything/cworker.py`, `src/canything/record.py`, `src/canything/runtime/cas.h`, `src/canything/worker.py`
+- `reads` | files=6 | mentions=10 | `example/c/textutil-py-c/cas.h`, `src/canything/bridge.py`, `src/canything/casvals.py`, `src/canything/generate.py`, `src/canything/manifest.py`, `src/canything/runtime/cas.h`
+- `record` | files=6 | mentions=10 | `src/canything/cli.py`, `src/canything/compare.py`, `src/canything/cworker.py`, `src/canything/gate.py`, `src/canything/record.py`, `src/canything/worker.py`
+- `generated` | files=6 | mentions=9 | `example/c/textutil-py-c/harness.c`, `example/c/textutil-py-c/port.h`, `src/canything/generate.py`, `src/canything/harness.py`, `src/canything/manifest.py`, `src/canything/record.py`
+- `undefined` | files=6 | mentions=9 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `src/canything/compare.py`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`, `src/canything/values.py`
+- `read` | files=6 | mentions=8 | `example/c/textutil-py-c/cas.c`, `src/canything/compare.py`, `src/canything/harness.py`, `src/canything/manifest.py`, `src/canything/record.py`, `src/canything/runtime/cas.c`
+- `textutil` | files=6 | mentions=8 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/harness.c`, `example/c/textutil-py-c/port.c`, `example/c/textutil-py-c/port.h`, `example/textutil.py`
+- `example` | files=6 | mentions=7 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/harness.c`, `example/c/textutil-py-c/port.c`, `example/c/textutil-py-c/port.h`, `example/textutil.py`
+- `void` | files=5 | mentions=74 | `example/c/textutil-py-c/cas.c`, `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `src/canything/runtime/cas.c`, `src/canything/runtime/cas.h`
+- `const` | files=5 | mentions=69 | `example/c/textutil-py-c/cas.h`, `example/c/textutil-py-c/port.c`, `example/c/textutil-py-c/port.h`, `src/canything/manifest.py`, `src/canything/runtime/cas.h`
+
+## Verb Edges
+
+- `canything` --depends_on--> `its` (strength 1.00)
+- `canything` --depends_on--> `json` (strength 0.88)
+- `canything` --depends_on--> `value` (strength 0.88)
+- `canything` --depends_on--> `reads` (strength 0.82)
+- `one` --depends_on--> `canything` (strength 0.82)
+- `original` --depends_on--> `canything` (strength 0.82)
+- `recorded` --depends_on--> `canything` (strength 0.82)
+- `canything` --depends_on--> `line` (strength 0.76)
+- `canything` --depends_on--> `one` (strength 0.76)
+- `canything` --depends_on--> `writes` (strength 0.76)
+- `one` --depends_on--> `its` (strength 0.76)
+- `original` --depends_on--> `its` (strength 0.76)
+- `call` --depends_on--> `canything` (strength 0.71)
+- `call` --depends_on--> `its` (strength 0.71)
+- `calls` --depends_on--> `canything` (strength 0.71)
+- `canything` --depends_on--> `write` (strength 0.71)
+- `recorded` --depends_on--> `its` (strength 0.71)
+- `answer` --depends_on--> `canything` (strength 0.65)
+- `answer` --depends_on--> `its` (strength 0.65)
+- `call` --depends_on--> `json` (strength 0.65)
+- `calls` --depends_on--> `its` (strength 0.65)
+- `canything` --depends_on--> `int` (strength 0.65)
+- `canything` --depends_on--> `not` (strength 0.65)
+- `canything` --depends_on--> `recording` (strength 0.65)
+- `canything` --depends_on--> `when` (strength 0.65)
+- `its` --depends_on--> `canything` (strength 0.65)
+- `line` --depends_on--> `its` (strength 0.65)
+- `one` --depends_on--> `value` (strength 0.65)
+- `original` --depends_on--> `json` (strength 0.65)
+- `port` --depends_on--> `canything` (strength 0.65)
+- `recording` --depends_on--> `canything` (strength 0.65)
+- `recording` --depends_on--> `its` (strength 0.65)
+- `when` --depends_on--> `canything` (strength 0.65)
+- `when` --depends_on--> `its` (strength 0.65)
+- `answer` --depends_on--> `json` (strength 0.59)
+- `call` --depends_on--> `reads` (strength 0.59)
+- `call` --depends_on--> `value` (strength 0.59)
+- `canything` --depends_on--> `answer` (strength 0.59)
+- `canything` --depends_on--> `call` (strength 0.59)
+- `line` --depends_on--> `canything` (strength 0.59)
+- `line` --depends_on--> `json` (strength 0.59)
+- `line` --depends_on--> `value` (strength 0.59)
+- `one` --depends_on--> `json` (strength 0.59)
+- `original` --depends_on--> `reads` (strength 0.59)
+- `original` --depends_on--> `value` (strength 0.59)
+- `port` --depends_on--> `its` (strength 0.59)
+- `record` --depends_on--> `canything` (strength 0.59)
+- `record` --depends_on--> `its` (strength 0.59)
+- `recorded` --depends_on--> `json` (strength 0.59)
+- `recorded` --depends_on--> `line` (strength 0.59)
+
+## Dialectic
+
+- Thesis: `answer` centralizes 10 files; Antithesis: `argument` pulls 10 files with 6 shared (Jaccard 0.43); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `answer` centralizes 10 files; Antithesis: `array` pulls 7 files with 6 shared (Jaccard 0.55); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `answer` centralizes 10 files; Antithesis: `call` pulls 12 files with 10 shared (Jaccard 0.83); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?
+- Thesis: `answer` centralizes 10 files; Antithesis: `canything` pulls 20 files with 8 shared (Jaccard 0.36); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?
+- Thesis: `answer` centralizes 10 files; Antithesis: `cas` pulls 7 files with 5 shared (Jaccard 0.42); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `answer` centralizes 10 files; Antithesis: `ctx` pulls 6 files with 4 shared (Jaccard 0.33); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `answer` centralizes 10 files; Antithesis: `error` pulls 6 files with 4 shared (Jaccard 0.33); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `answer` centralizes 10 files; Antithesis: `function` pulls 6 files with 5 shared (Jaccard 0.45); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `answer` centralizes 10 files; Antithesis: `harness` pulls 9 files with 5 shared (Jaccard 0.36); Synthesis: should they merge, split by layer, or keep `bridges` explicit?
+- Thesis: `answer` centralizes 10 files; Antithesis: `holds` pulls 7 files with 4 shared (Jaccard 0.31); Synthesis: should they merge, split by layer, or keep `bridges` explicit?

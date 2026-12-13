@@ -1,0 +1,5 @@
+# `src.canything`
+
+> Source: [src/canything/__init__.py:1](../../src/canything/__init__.py#L1) | language `py` | coverage 100.0% | [API index](../index.md)
+
+canything: port anything to C, one verified piece at a time.

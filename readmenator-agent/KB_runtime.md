@@ -1,0 +1,125 @@
+# Subsystem: runtime
+
+## src/canything/runtime/cas.c
+- Doc: arena_check: }; static void arena_free(CasCtx *ctx) { ArenaEntry *e = ctx->arena; while (e) {...
+- Layer: utility
+- Language: c
+- Symbols:
+  - `ArenaEntry` (struct, line 86)
+  - `CasCtx` (struct, line 92)
+  - `Buf` (struct, line 17)
+  - `Parser` (struct, line 180)
+  - `buf_init` (function, line 23) `static void buf_init(Buf *b)`
+  - `buf_free` (function, line 29) `static void buf_free(Buf *b)`
+  - `buf_grow` (function, line 34) `static int buf_grow(Buf *b, size_t extra)`
+  - `buf_putn` (function, line 46) `static int buf_putn(Buf *b, const char *s, size_t n)`
+  - `buf_puts` (function, line 54) `static int buf_puts(Buf *b, const char *s)`
+  - `buf_putc` (function, line 56) `static int buf_putc(Buf *b, char c)`
+  - `buf_printf` (function, line 58) `static int buf_printf(Buf *b, const char *fmt, ...)`
+  - `arena_free` (function, line 105) `static void arena_free(CasCtx *ctx)`
+  - `arena_check` (function, line 117) `static const char *arena_check(CasCtx *ctx)`
+  - `cas_ctx_new` (function, line 128) `CasCtx *cas_ctx_new(void *user)`
+  - `cas_ctx_user` (function, line 137) `void *cas_ctx_user(CasCtx *ctx)`
+  - `cas_alloc` (function, line 139) `void *cas_alloc(CasCtx *ctx, size_t n)`
+  - `cas_dupn` (function, line 155) `char *cas_dupn(CasCtx *ctx, const char *text, size_t len)`
+  - `cas_dup` (function, line 163) `char *cas_dup(CasCtx *ctx, const char *text)`
+  - `cas_take` (function, line 168) `const char *cas_take(CasCtx *ctx, const void *text, size_t len)`
+  - `skip_ws` (function, line 186) `static void skip_ws(Parser *ps)`
+  - `hex4` (function, line 192) `static int hex4(Parser *ps, unsigned *out)`
+  - `put_utf8` (function, line 207) `static size_t put_utf8(char *dst, unsigned cp)`
+  - `dup_n` (function, line 230) `static char *dup_n(const char *s, size_t n)`
+  - `parse_string_raw` (function, line 238) `static char *parse_string_raw(Parser *ps, size_t *len_out)`
+  - `value_new` (function, line 316) `static CasValue *value_new(CasKind kind)`
+  - `push_item` (function, line 322) `static int push_item(CasValue *v, size_t *cap, CasValue item, char *key)`
+  - `parse_value` (function, line 341) `static CasValue *parse_value(Parser *ps, int depth)`
+  - `cas_json_parse` (function, line 505) `CasValue *cas_json_parse(const char *text, size_t len, const char **err)`
+  - `value_clear` (function, line 512) `static void value_clear(CasValue *value)`
+  - `cas_json_free` (function, line 528) `void cas_json_free(CasValue *value)`
+  - `cas_json_get` (function, line 534) `const CasValue *cas_json_get(const CasValue *object, const char *key)`
+  - `valid_utf8` (function, line 545) `static int valid_utf8(const unsigned char *s, size_t len, size_t *step)`
+  - `cas_json_write_string` (function, line 586) `void cas_json_write_string(const char *text, size_t len,
+                           void (*sink)(...`
+  - `buf_sink` (function, line 628) `static void buf_sink(void *user, const char *data, size_t len)`
+  - `write_number` (function, line 632) `static void write_number(Buf *b, double d, const char *raw)`
+  - `write_value` (function, line 657) `static void write_value(Buf *b, const CasValue *v)`
+  - `cas_json_write_to` (function, line 684) `void cas_json_write_to(const CasValue *value, void (*sink)(void *, const char *, size_t),
+       ...`
+  - `cas_json_write` (function, line 693) `char *cas_json_write(const CasValue *value, size_t *len)`
+  - `read_line` (function, line 706) `static int read_line(FILE *in, Buf *line)`
+  - `arg_text` (function, line 719) `static const char *arg_text(const CasValue *v)`
+  - `cas_argc` (function, line 723) `size_t cas_argc(CasCtx *ctx)`
+  - `cas_fn` (function, line 725) `const char *cas_fn(CasCtx *ctx)`
+  - `cas_arg` (function, line 727) `const char *cas_arg(CasCtx *ctx, size_t i)`
+  - `cas_arg_is_undefined` (function, line 732) `int cas_arg_is_undefined(CasCtx *ctx, size_t i)`
+  - `cas_str` (function, line 740) `const char *cas_str(CasCtx *ctx, size_t i)`
+  - `cas_int` (function, line 754) `int cas_int(CasCtx *ctx, size_t i, long long *out)`
+  - `cas_double` (function, line 785) `int cas_double(CasCtx *ctx, size_t i, double *out)`
+  - `cas_bool` (function, line 803) `int cas_bool(CasCtx *ctx, size_t i, int *out)`
+  - `array_items` (function, line 829) `static const CasValue *array_items(CasCtx *ctx, size_t i, size_t *len)`
+  - `cas_array_len` (function, line 842) `size_t cas_array_len(CasCtx *ctx, size_t i)`
+  - `cas_str_array` (function, line 848) `const char **cas_str_array(CasCtx *ctx, size_t i, size_t *len)`
+  - `cas_int_array` (function, line 865) `long long *cas_int_array(CasCtx *ctx, size_t i, size_t *len)`
+  - `cas_double_array` (function, line 881) `double *cas_double_array(CasCtx *ctx, size_t i, size_t *len)`
+  - `cas_nan` (function, line 896) `double cas_nan(void)`
+  - `cas_infinity` (function, line 897) `double cas_infinity(void)`
+  - `answer_raw` (function, line 899) `static void answer_raw(CasCtx *ctx, const char *json)`
+  - `cas_return` (function, line 906) `void cas_return(CasCtx *ctx, const char *json)`
+  - `cas_return_str` (function, line 908) `void cas_return_str(CasCtx *ctx, const char *text)`
+  - `cas_return_int` (function, line 919) `void cas_return_int(CasCtx *ctx, long long value)`
+  - `cas_return_double` (function, line 926) `void cas_return_double(CasCtx *ctx, double value)`
+  - `cas_return_bool` (function, line 933) `void cas_return_bool(CasCtx *ctx, int value)`
+  - `cas_return_null` (function, line 937) `void cas_return_null(CasCtx *ctx)`
+  - `cas_throw` (function, line 939) `void cas_throw(CasCtx *ctx, const char *type, const char *message)`
+  - `cas_panic` (function, line 948) `void cas_panic(CasCtx *ctx, const char *message)`
+  - `cas_call` (function, line 952) `int cas_call(CasCtx *ctx, void *in, void *out, int (*dispatch)(CasCtx *ctx))`
+  - `CAS_GUARD` (macro, line 83) `#define CAS_GUARD`
+  - `CAS_GUARD_BYTE` (macro, line 84) `#define CAS_GUARD_BYTE`
+  - `CAS_MAX_DEPTH` (macro, line 178) `#define CAS_MAX_DEPTH`
+- Depends on: `src/canything/runtime/cas.h`
+
+## src/canything/runtime/cas.h
+- Doc: cas_call: Runs one call: reads it from `in`, answers on `out`.
+- Layer: utility
+- Language: h
+- Symbols:
+  - `CasValue` (struct, line 88)
+  - `CasCtx` (type_alias, line 29) `typedef struct CasCtx CasCtx;`
+  - `CasValue` (type_alias, line 86) `typedef struct CasValue CasValue;`
+  - `cas_ctx_new` (function, line 32) `CasCtx *cas_ctx_new(void *user);`
+  - `cas_ctx_user` (function, line 33) `void *cas_ctx_user(CasCtx *ctx);`
+  - `cas_call` (function, line 36) `int cas_call(CasCtx *ctx, void *in, void *out, int (*dispatch)(CasCtx *ctx));`
+  - `cas_argc` (function, line 40) `size_t cas_argc(CasCtx *ctx);`
+  - `cas_fn` (function, line 42) `const char *cas_fn(CasCtx *ctx);`
+  - `cas_arg` (function, line 44) `const char *cas_arg(CasCtx *ctx, size_t i);`
+  - `cas_arg_is_undefined` (function, line 45) `int cas_arg_is_undefined(CasCtx *ctx, size_t i);`
+  - `cas_str` (function, line 46) `const char *cas_str(CasCtx *ctx, size_t i);`
+  - `cas_int` (function, line 47) `int cas_int(CasCtx *ctx, size_t i, long long *out);`
+  - `cas_double` (function, line 48) `int cas_double(CasCtx *ctx, size_t i, double *out);`
+  - `cas_bool` (function, line 49) `int cas_bool(CasCtx *ctx, size_t i, int *out);`
+  - `cas_array_len` (function, line 52) `size_t cas_array_len(CasCtx *ctx, size_t i);`
+  - `cas_str_array` (function, line 53) `const char **cas_str_array(CasCtx *ctx, size_t i, size_t *len);`
+  - `cas_int_array` (function, line 54) `long long *cas_int_array(CasCtx *ctx, size_t i, size_t *len);`
+  - `cas_double_array` (function, line 55) `double *cas_double_array(CasCtx *ctx, size_t i, size_t *len);`
+  - `cas_take` (function, line 61) `const char *cas_take(CasCtx *ctx, const void *text, size_t len);`
+  - `cas_return` (function, line 63) `void cas_return(CasCtx *ctx, const char *json);`
+  - `cas_return_str` (function, line 64) `void cas_return_str(CasCtx *ctx, const char *text);`
+  - `cas_return_int` (function, line 65) `void cas_return_int(CasCtx *ctx, long long value);`
+  - `cas_return_double` (function, line 66) `void cas_return_double(CasCtx *ctx, double value);`
+  - `cas_return_bool` (function, line 67) `void cas_return_bool(CasCtx *ctx, int value);`
+  - `cas_return_null` (function, line 68) `void cas_return_null(CasCtx *ctx);`
+  - `cas_throw` (function, line 70) `void cas_throw(CasCtx *ctx, const char *type, const char *message);`
+  - `cas_panic` (function, line 71) `void cas_panic(CasCtx *ctx, const char *message);`
+  - `cas_alloc` (function, line 76) `void *cas_alloc(CasCtx *ctx, size_t n);`
+  - `cas_dup` (function, line 78) `char *cas_dup(CasCtx *ctx, const char *text);`
+  - `cas_dupn` (function, line 79) `char *cas_dupn(CasCtx *ctx, const char *text, size_t len);`
+  - `cas_nan` (function, line 80) `double cas_nan(void);`
+  - `cas_infinity` (function, line 81) `double cas_infinity(void);`
+  - `cas_json_parse` (function, line 102) `CasValue *cas_json_parse(const char *text, size_t len, const char **err);`
+  - `cas_json_free` (function, line 103) `void cas_json_free(CasValue *value);`
+  - `cas_json_get` (function, line 105) `const CasValue *cas_json_get(const CasValue *object, const char *key);`
+  - `cas_json_write` (function, line 107) `char *cas_json_write(const CasValue *value, size_t *len);`
+  - `cas_json_write_to` (function, line 108) `void cas_json_write_to(const CasValue *value, void (*sink)(void *, const char *, size_t), void *user);`
+  - `cas_json_write_string` (function, line 111) `void cas_json_write_string(const char *text, size_t len, void (*sink)(void *, const char *, size_t), void *user);`
+  - `CasCtx` (variable, line 25) `extern "C" { #endif /* ---- the context of one harness process ---- */ typedef struct CasCtx CasCtx;`
+  - `CAS_H` (macro, line 19) `#define CAS_H`
+- Imported by: `src/canything/runtime/cas.c`

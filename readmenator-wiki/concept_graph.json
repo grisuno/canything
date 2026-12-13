@@ -1,0 +1,2637 @@
+{
+  "concepts": [
+    {
+      "name": "canything",
+      "files": [
+        "example/c/textutil-py-c/harness.c",
+        "example/c/textutil-py-c/port.h",
+        "src/canything/__init__.py",
+        "src/canything/bridge.py",
+        "src/canything/casvals.py",
+        "src/canything/cli.py",
+        "src/canything/codec.py",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/gate.py",
+        "src/canything/generate.py",
+        "src/canything/harness.py",
+        "src/canything/manifest.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "src/canything/selftest.py",
+        "src/canything/values.py",
+        "src/canything/worker.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 37,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "one",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "src/canything/__init__.py",
+        "src/canything/casvals.py",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/gate.py",
+        "src/canything/generate.py",
+        "src/canything/harness.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.h",
+        "src/canything/selftest.py",
+        "src/canything/values.py",
+        "src/canything/worker.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 43,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "value",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "example/c/textutil-py-c/port.h",
+        "example/textutil.py",
+        "src/canything/bridge.py",
+        "src/canything/casvals.py",
+        "src/canything/codec.py",
+        "src/canything/cworker.py",
+        "src/canything/generate.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "src/canything/values.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 116,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "port",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "example/c/textutil-py-c/port.h",
+        "example/textutil.py",
+        "src/canything/__init__.py",
+        "src/canything/bridge.py",
+        "src/canything/cli.py",
+        "src/canything/compare.py",
+        "src/canything/gate.py",
+        "src/canything/harness.py",
+        "src/canything/manifest.py",
+        "src/canything/runtime/cas.h",
+        "src/canything/selftest.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 51,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "line",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/casvals.py",
+        "src/canything/cli.py",
+        "src/canything/codec.py",
+        "src/canything/compare.py",
+        "src/canything/harness.py",
+        "src/canything/manifest.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "src/canything/values.py",
+        "src/canything/worker.py"
+      ],
+      "mentions": 19,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "json",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py",
+        "src/canything/casvals.py",
+        "src/canything/cli.py",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/harness.py",
+        "src/canything/manifest.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "src/canything/values.py"
+      ],
+      "mentions": 92,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "call",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py",
+        "src/canything/codec.py",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/generate.py",
+        "src/canything/harness.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "src/canything/worker.py"
+      ],
+      "mentions": 45,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "recorded",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/harness.c",
+        "src/canything/bridge.py",
+        "src/canything/cli.py",
+        "src/canything/codec.py",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/gate.py",
+        "src/canything/generate.py",
+        "src/canything/harness.py",
+        "src/canything/runtime/cas.h",
+        "tests/test_canything.py"
+      ],
+      "mentions": 23,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "when",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.h",
+        "example/textutil.py",
+        "src/canything/bridge.py",
+        "src/canything/compare.py",
+        "src/canything/gate.py",
+        "src/canything/harness.py",
+        "src/canything/manifest.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.h",
+        "src/canything/values.py"
+      ],
+      "mentions": 33,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "its",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "src/canything/bridge.py",
+        "src/canything/casvals.py",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/generate.py",
+        "src/canything/harness.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.h",
+        "src/canything/worker.py"
+      ],
+      "mentions": 21,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "original",
+      "files": [
+        "example/textutil.py",
+        "src/canything/bridge.py",
+        "src/canything/cli.py",
+        "src/canything/codec.py",
+        "src/canything/cworker.py",
+        "src/canything/gate.py",
+        "src/canything/harness.py",
+        "src/canything/record.py",
+        "src/canything/selftest.py",
+        "src/canything/worker.py"
+      ],
+      "mentions": 23,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "answer",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/harness.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "src/canything/worker.py"
+      ],
+      "mentions": 21,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "recording",
+      "files": [
+        "src/canything/casvals.py",
+        "src/canything/cli.py",
+        "src/canything/codec.py",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/gate.py",
+        "src/canything/generate.py",
+        "src/canything/record.py",
+        "src/canything/values.py",
+        "src/canything/worker.py"
+      ],
+      "mentions": 15,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "argument",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py",
+        "src/canything/codec.py",
+        "src/canything/cworker.py",
+        "src/canything/gate.py",
+        "src/canything/generate.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "tests/test_canything.py"
+      ],
+      "mentions": 14,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "text",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "example/c/textutil-py-c/port.h",
+        "example/textutil.py",
+        "src/canything/compare.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "tests/test_canything.py"
+      ],
+      "mentions": 57,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "int",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "example/c/textutil-py-c/port.h",
+        "src/canything/casvals.py",
+        "src/canything/manifest.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "src/canything/values.py"
+      ],
+      "mentions": 44,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "harness",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/harness.c",
+        "src/canything/bridge.py",
+        "src/canything/cli.py",
+        "src/canything/cworker.py",
+        "src/canything/harness.py",
+        "src/canything/runtime/cas.h",
+        "src/canything/values.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 22,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "number",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/casvals.py",
+        "src/canything/compare.py",
+        "src/canything/harness.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "src/canything/values.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 14,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "runs",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/codec.py",
+        "src/canything/cworker.py",
+        "src/canything/gate.py",
+        "src/canything/generate.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.h",
+        "src/canything/selftest.py",
+        "src/canything/worker.py"
+      ],
+      "mentions": 13,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "each",
+      "files": [
+        "example/c/textutil-py-c/port.h",
+        "example/textutil.py",
+        "src/canything/bridge.py",
+        "src/canything/gate.py",
+        "src/canything/generate.py",
+        "src/canything/manifest.py",
+        "src/canything/record.py",
+        "src/canything/selftest.py",
+        "src/canything/worker.py"
+      ],
+      "mentions": 11,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "len",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "src/canything/bridge.py",
+        "src/canything/cworker.py",
+        "src/canything/generate.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 47,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "values",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/codec.py",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/generate.py",
+        "src/canything/harness.py",
+        "src/canything/runtime/cas.h",
+        "src/canything/values.py"
+      ],
+      "mentions": 15,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "cas",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "example/c/textutil-py-c/port.h",
+        "src/canything/bridge.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 356,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "array",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py",
+        "src/canything/cworker.py",
+        "src/canything/generate.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 43,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "write",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/casvals.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "tests/test_canything.py"
+      ],
+      "mentions": 23,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "raw",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/casvals.py",
+        "src/canything/harness.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "tests/test_canything.py"
+      ],
+      "mentions": 21,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "string",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/generate.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 11,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "writes",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py",
+        "src/canything/casvals.py",
+        "src/canything/runtime/cas.h",
+        "src/canything/selftest.py",
+        "src/canything/worker.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 9,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "holds",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py",
+        "src/canything/cli.py",
+        "src/canything/codec.py",
+        "src/canything/cworker.py",
+        "src/canything/manifest.py",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 7,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "ctx",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "example/c/textutil-py-c/port.h",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 158,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "error",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/compare.py",
+        "src/canything/generate.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.h",
+        "tests/test_canything.py"
+      ],
+      "mentions": 27,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "key",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/casvals.py",
+        "src/canything/compare.py",
+        "src/canything/runtime/cas.h",
+        "src/canything/values.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 18,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "cases",
+      "files": [
+        "src/canything/cli.py",
+        "src/canything/compare.py",
+        "src/canything/generate.py",
+        "src/canything/harness.py",
+        "src/canything/record.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 15,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "crate",
+      "files": [
+        "src/canything/bridge.py",
+        "src/canything/cli.py",
+        "src/canything/cworker.py",
+        "src/canything/harness.py",
+        "src/canything/selftest.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 15,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "calls",
+      "files": [
+        "example/c/textutil-py-c/harness.c",
+        "src/canything/cworker.py",
+        "src/canything/gate.py",
+        "src/canything/generate.py",
+        "src/canything/harness.py",
+        "src/canything/record.py"
+      ],
+      "mentions": 14,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "bridge",
+      "files": [
+        "example/c/textutil-py-c/harness.c",
+        "example/c/textutil-py-c/port.h",
+        "src/canything/bridge.py",
+        "src/canything/cli.py",
+        "src/canything/harness.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 13,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "function",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py",
+        "src/canything/compare.py",
+        "src/canything/generate.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 13,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "not",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/casvals.py",
+        "src/canything/cworker.py",
+        "src/canything/gate.py",
+        "src/canything/manifest.py",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 12,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "diff",
+      "files": [
+        "src/canything/cli.py",
+        "src/canything/compare.py",
+        "src/canything/gate.py",
+        "src/canything/harness.py",
+        "src/canything/selftest.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 11,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "python",
+      "files": [
+        "example/c/textutil-py-c/port.c",
+        "src/canything/casvals.py",
+        "src/canything/codec.py",
+        "src/canything/cworker.py",
+        "src/canything/manifest.py",
+        "tests/test_canything.py"
+      ],
+      "mentions": 11,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "process",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/codec.py",
+        "src/canything/cworker.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.h",
+        "src/canything/worker.py"
+      ],
+      "mentions": 10,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "reads",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py",
+        "src/canything/casvals.py",
+        "src/canything/generate.py",
+        "src/canything/manifest.py",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 10,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "record",
+      "files": [
+        "src/canything/cli.py",
+        "src/canything/compare.py",
+        "src/canything/cworker.py",
+        "src/canything/gate.py",
+        "src/canything/record.py",
+        "src/canything/worker.py"
+      ],
+      "mentions": 10,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "generated",
+      "files": [
+        "example/c/textutil-py-c/harness.c",
+        "example/c/textutil-py-c/port.h",
+        "src/canything/generate.py",
+        "src/canything/harness.py",
+        "src/canything/manifest.py",
+        "src/canything/record.py"
+      ],
+      "mentions": 9,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "undefined",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "src/canything/compare.py",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h",
+        "src/canything/values.py"
+      ],
+      "mentions": 9,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "read",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "src/canything/compare.py",
+        "src/canything/harness.py",
+        "src/canything/manifest.py",
+        "src/canything/record.py",
+        "src/canything/runtime/cas.c"
+      ],
+      "mentions": 8,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "textutil",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/harness.c",
+        "example/c/textutil-py-c/port.c",
+        "example/c/textutil-py-c/port.h",
+        "example/textutil.py"
+      ],
+      "mentions": 8,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "example",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/harness.c",
+        "example/c/textutil-py-c/port.c",
+        "example/c/textutil-py-c/port.h",
+        "example/textutil.py"
+      ],
+      "mentions": 7,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "void",
+      "files": [
+        "example/c/textutil-py-c/cas.c",
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "src/canything/runtime/cas.c",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 74,
+      "confidence": "EXTRACTED"
+    },
+    {
+      "name": "const",
+      "files": [
+        "example/c/textutil-py-c/cas.h",
+        "example/c/textutil-py-c/port.c",
+        "example/c/textutil-py-c/port.h",
+        "src/canything/manifest.py",
+        "src/canything/runtime/cas.h"
+      ],
+      "mentions": 69,
+      "confidence": "EXTRACTED"
+    }
+  ],
+  "relations": [
+    {
+      "source": "canything",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 1.0,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "json",
+      "verb": "depends_on",
+      "strength": 0.88,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.88,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/harness.c->example/c/textutil-py-c/port.h",
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "reads",
+      "verb": "depends_on",
+      "strength": 0.82,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "one",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.82,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.c->example/c/textutil-py-c/port.h",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py"
+      ]
+    },
+    {
+      "source": "original",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.82,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "recorded",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.82,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/harness.c->example/c/textutil-py-c/port.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "line",
+      "verb": "depends_on",
+      "strength": 0.76,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "one",
+      "verb": "depends_on",
+      "strength": 0.76,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "writes",
+      "verb": "depends_on",
+      "strength": 0.76,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py"
+      ]
+    },
+    {
+      "source": "one",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.76,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py"
+      ]
+    },
+    {
+      "source": "original",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.76,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py"
+      ]
+    },
+    {
+      "source": "call",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.71,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "call",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.71,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "calls",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.71,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/harness.c->example/c/textutil-py-c/port.h",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "write",
+      "verb": "depends_on",
+      "strength": 0.71,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "recorded",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.71,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "answer",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "answer",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "call",
+      "target": "json",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "calls",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "int",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/harness.c->example/c/textutil-py-c/port.h",
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "not",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "recording",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "when",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/harness.c->example/c/textutil-py-c/port.h",
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py"
+      ]
+    },
+    {
+      "source": "its",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.c->example/c/textutil-py-c/port.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "line",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "one",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.c->example/c/textutil-py-c/port.h",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "original",
+      "target": "json",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "port",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.c->example/c/textutil-py-c/port.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py"
+      ]
+    },
+    {
+      "source": "recording",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "recording",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "when",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "when",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.65,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "answer",
+      "target": "json",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "call",
+      "target": "reads",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "call",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "answer",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "call",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "line",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "line",
+      "target": "json",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "line",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "one",
+      "target": "json",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "original",
+      "target": "reads",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "original",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "port",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "record",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "record",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "recorded",
+      "target": "json",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "recorded",
+      "target": "line",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "recorded",
+      "target": "reads",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "recorded",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/harness.c->example/c/textutil-py-c/port.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "when",
+      "target": "json",
+      "verb": "depends_on",
+      "strength": 0.59,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "answer",
+      "target": "reads",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "answer",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "argument",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "argument",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "call",
+      "target": "line",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "call",
+      "target": "one",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "call",
+      "target": "writes",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "calls",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/harness.c->example/c/textutil-py-c/port.h",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "each",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/harness.c->example/c/textutil-py-c/port.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "function",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "key",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "number",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "python",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "canything",
+      "target": "raw",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "cases",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "cases",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "diff",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "diff",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "harness",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/harness.c->example/c/textutil-py-c/port.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "json",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "json",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "line",
+      "target": "one",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "line",
+      "target": "reads",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "line",
+      "target": "writes",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "one",
+      "target": "reads",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "one",
+      "target": "recording",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "one",
+      "target": "writes",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "original",
+      "target": "line",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "original",
+      "target": "one",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "original",
+      "target": "recording",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "original",
+      "target": "writes",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "port",
+      "target": "json",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "port",
+      "target": "line",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "port",
+      "target": "reads",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "port",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.c->example/c/textutil-py-c/port.h",
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "read",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    },
+    {
+      "source": "recorded",
+      "target": "one",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "recorded",
+      "target": "recording",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "recorded",
+      "target": "write",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "recorded",
+      "target": "writes",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "tests/test_canything.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "recording",
+      "target": "json",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "recording",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/cli.py->src/canything/casvals.py",
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "runs",
+      "target": "canything",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "runs",
+      "target": "its",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "src/canything/codec.py->src/canything/casvals.py",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "when",
+      "target": "reads",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/bridge.py->src/canything/manifest.py",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py"
+      ]
+    },
+    {
+      "source": "when",
+      "target": "value",
+      "verb": "depends_on",
+      "strength": 0.53,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/port.h->example/c/textutil-py-c/cas.h",
+        "src/canything/compare.py->src/canything/casvals.py",
+        "src/canything/gate.py->src/canything/bridge.py",
+        "src/canything/gate.py->src/canything/casvals.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/casvals.py",
+        "src/canything/record.py->src/canything/cworker.py"
+      ]
+    },
+    {
+      "source": "answer",
+      "target": "call",
+      "verb": "depends_on",
+      "strength": 0.47,
+      "confidence": "INFERRED",
+      "evidence": [
+        "example/c/textutil-py-c/cas.c->example/c/textutil-py-c/cas.h",
+        "src/canything/cworker.py->src/canything/bridge.py",
+        "src/canything/cworker.py->src/canything/record.py",
+        "src/canything/harness.py->src/canything/bridge.py",
+        "src/canything/harness.py->src/canything/record.py",
+        "src/canything/record.py->src/canything/bridge.py",
+        "src/canything/record.py->src/canything/cworker.py",
+        "src/canything/runtime/cas.c->src/canything/runtime/cas.h"
+      ]
+    }
+  ],
+  "dialectic": [
+    "Thesis: `answer` centralizes 10 files; Antithesis: `argument` pulls 10 files with 6 shared (Jaccard 0.43); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `answer` centralizes 10 files; Antithesis: `array` pulls 7 files with 6 shared (Jaccard 0.55); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `answer` centralizes 10 files; Antithesis: `call` pulls 12 files with 10 shared (Jaccard 0.83); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?",
+    "Thesis: `answer` centralizes 10 files; Antithesis: `canything` pulls 20 files with 8 shared (Jaccard 0.36); Synthesis: should they merge, split by layer, or keep `depends_on` explicit?",
+    "Thesis: `answer` centralizes 10 files; Antithesis: `cas` pulls 7 files with 5 shared (Jaccard 0.42); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `answer` centralizes 10 files; Antithesis: `ctx` pulls 6 files with 4 shared (Jaccard 0.33); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `answer` centralizes 10 files; Antithesis: `error` pulls 6 files with 4 shared (Jaccard 0.33); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `answer` centralizes 10 files; Antithesis: `function` pulls 6 files with 5 shared (Jaccard 0.45); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `answer` centralizes 10 files; Antithesis: `harness` pulls 9 files with 5 shared (Jaccard 0.36); Synthesis: should they merge, split by layer, or keep `bridges` explicit?",
+    "Thesis: `answer` centralizes 10 files; Antithesis: `holds` pulls 7 files with 4 shared (Jaccard 0.31); Synthesis: should they merge, split by layer, or keep `bridges` explicit?"
+  ]
+}
