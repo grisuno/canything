@@ -4,3 +4,4 @@ __pycache__/
 build/
 .canything/
 .readmenator_cache/
+dist/
