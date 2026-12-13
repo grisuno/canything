@@ -1,0 +1,64 @@
+{
+  "schema": "canything/manifest@1",
+  "root": "../..",
+  "unit": "textutil.py",
+  "language": "python",
+  "crate_name": "textutil-py-c",
+  "source": "textutil.py",
+  "exports": [
+    {
+      "name": "has_at",
+      "returns": "int",
+      "origin": "bool",
+      "params": [
+        {
+          "name": "text",
+          "type": "const char *",
+          "origin": "str"
+        }
+      ],
+      "doc": "True when text contains an @.",
+      "class": null
+    },
+    {
+      "name": "clamp",
+      "returns": "long long",
+      "origin": "int",
+      "params": [
+        {
+          "name": "value",
+          "type": "long long",
+          "origin": "int"
+        },
+        {
+          "name": "low",
+          "type": "long long",
+          "origin": "int"
+        },
+        {
+          "name": "high",
+          "type": "long long",
+          "origin": "int"
+        }
+      ],
+      "doc": "value kept between low and high.",
+      "class": null
+    },
+    {
+      "name": "initials",
+      "returns": "const char *",
+      "origin": "str",
+      "params": [
+        {
+          "name": "name",
+          "type": "const char *",
+          "origin": "str"
+        }
+      ],
+      "doc": "The first character of each word: \"ada lovelace\" -> \"al\".",
+      "class": null
+    }
+  ],
+  "classes": [],
+  "settings": {}
+}

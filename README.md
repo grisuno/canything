@@ -1,0 +1,112 @@
+# canything
+
+**Port anything to C, one verified piece at a time.**
+
+canything is a C-targeted take on [rust-anything](https://github.com/erkamyaman/rust-anything):
+it records how the original program behaves, replays the same inputs against a C port, and shows
+you exactly where the two differ. It runs locally, with no account and no telemetry.
+
+The tool is written in Python (the implementation language does not matter; the *target* is C),
+and it generates the C harness, the runtime and the port stubs itself.
+
+```
+analyze ──> bridge ──> record ──> port.c ──> build ──> diff ──> gate
+ what to     the C      what the   you or      compile   every     done means
+ port first  crate and  original   your agent  the       recorded  this passes
+             harness    does       writes it   harness   case
+```
+
+## Why
+
+A C port can compile, pass the old unit tests, and still be wrong on inputs nobody wrote
+down: a string with an emoji, a negative zero, a list where a number was expected. The hard
+part of a migration is deciding **which behavior must stay the same** and picking inputs that
+catch a change. canything does that part mechanically:
+
+- `record` runs the original on generated edge cases (and on calls from its own tests) and
+  saves every answer, including the errors it threw.
+- `diff` replays those calls against the C port and compares answers with the same rules.
+- `gate` refuses to call the port done until it matches the recording, survives fresh
+  inputs, and passes the source checks.
+
+## Install
+
+From this repository (Python 3.10+ and a C compiler):
+
+```sh
+pip install -e .
+canything --help
+```
+
+## Try it
+
+`example/textutil.py` is a small Python module with a reference C port in
+`example/c/textutil-py-c/port.c`.
+
+```sh
+canything analyze example
+canything bridge example textutil.py
+canything record example/c/textutil-py-c
+canything diff   example/c/textutil-py-c     # every recorded case
+canything gate   example/c/textutil-py-c     # the full check
+```
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `analyze <repo>` | Reads the repo without running it: units, exported functions and classes, each parameter's C type, and the port order. `--json` for the machine-readable report. |
+| `bridge <repo> <unit>` | Writes `c/<unit>-c/` with the manifest (`canything.json`), `port.h`, `port.c` stubs, the harness, the C runtime and a Makefile. |
+| `record <crate>` | Runs the original on generated edge cases, traps and `--inputs` calls (and `--from-tests`), saving `cases.jsonl`. `--again` repeats the last run. |
+| `build <crate>` | Compiles the harness (`make`). |
+| `diff <crate>` | Replays every recorded case against the port; lists mismatches by JSON path and groups them by likely cause. `--all`, `--group`, `--messages`, `--float-tolerance`, `--ignore-key-order`, `--redact`, `--json`. |
+| `gate <crate>` | build, behavior, recording not stale or altered, held-out inputs (`--held-out-cases`), source checks, size. Prints pass or fail per check. |
+| `fuzz <crate>` | Fresh inputs from a new seed through the original and the port; `--keep` appends the mismatching ones to the recording. |
+| `bench <crate>` | Times the recorded cases on the original and on the port (through the harness, so the crossing is included). |
+| `cases <crate>` | What the recording holds: per function, cases, how many threw, the errors thrown most; `--stats` for the kinds of arguments and results. |
+| `selftest` | Checks the checking: plants wrong ports and requires `diff`/`gate` to refuse each, and a correct port to pass. |
+
+## What is supported
+
+- **Sources that can be recorded today:** Python (run in a worker subprocess, so a crash or a
+  runaway allocation is a dropped input, not a dead recording) and C (compiled to a shared
+  library and called with `ctypes`). Go and TypeScript/JavaScript can be analyzed, but `record`
+  refuses them with a clear message until their workers exist.
+- **Target:** C11, through a harness that speaks JSON-lines: one recorded call in, one answer
+  out. The port takes C types (`const char *`, `double`, `long long`, arrays with a length) and
+  answers with `cas_return_*` or `cas_throw`.
+
+## How a call is compared
+
+The recording is the spec. The answer must match it: objects key by key in order (unless
+`--ignore-key-order`), floats by value (within `--float-tolerance`), `NaN` as `NaN`, `-0`
+distinct from `0`, and errors by class (`--messages` also compares the text; C and Go originals
+always compare text, since their errors have no class). Values JSON cannot hold travel as
+markers (`{"$num":"NaN"}`, `{"$undefined":true}`, ...), so nothing is lost on the way.
+
+## What a pass means
+
+`diff` passing means the port matched every recorded case under the chosen rules. `gate`
+passing means it also matched fresh held-out inputs, left no stubs, stayed within the size
+budget, and the recording was neither stale nor hand-edited. Untested inputs can still behave
+differently: widen the domain with `--inputs`, `--from-tests`, or `fuzz --generator`.
+
+## Layout
+
+```
+src/canything/          the tool (Python)
+src/canything/runtime/  cas.h, cas.c: the C runtime the harness and the port use
+example/                a small original and a reference port
+tests/                  pytest suite
+```
+
+## Limits and next steps
+
+- `record` for Go and TypeScript/JavaScript (analyze and bridge already work for them).
+- `shadow` (running both versions side by side), `enable`/`disable`, `--pin-clock`, classes with
+  state exploration, and the MCP server that rust-anything offers.
+- Structs by value at the boundary: today a structured argument crosses as JSON text.
+
+## License
+
+MIT.

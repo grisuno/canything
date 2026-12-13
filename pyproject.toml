@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canything"
+version = "0.1.0"
+description = "Port anything to C, one verified piece at a time: record the original's behavior, replay it against the C port, refuse to pass when they differ."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["migration", "port", "c", "ffi", "testing", "differential"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: C",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+canything = "canything.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+canything = ["runtime/*.c", "runtime/*.h"]
